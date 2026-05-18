@@ -191,7 +191,7 @@ Módulo principal de mobiliario y propiedades para renta.
 # 📂 Estructura del proyecto
 
 ```bash
-event-properties-rental-system-backend/
+APIBackendAdministracionEventos/
 │
 ├── controllers/             # Controladores de la API
 ├── models/                  # Modelos de base de datos
@@ -226,7 +226,7 @@ event-properties-rental-system-backend/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/isairey/event-properties-rental-system-backend.git
+git clone https://github.com/isairey/APIBackendAdministracionEventos.git
 ```
 
 ---
@@ -234,7 +234,7 @@ git clone https://github.com/isairey/event-properties-rental-system-backend.git
 ## 2️⃣ Entrar al proyecto
 
 ```bash
-cd event-properties-rental-system-backend
+cd APIBackendAdministracionEventos
 ```
 
 ---
